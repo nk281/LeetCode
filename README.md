@@ -103,6 +103,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0069-sqrtx](https://github.com/nk281/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0204-count-primes](https://github.com/nk281/LeetCode/tree/main/0204-count-primes/) | Medium |
+| [0507-perfect-number](https://github.com/nk281/LeetCode/tree/main/0507-perfect-number/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
