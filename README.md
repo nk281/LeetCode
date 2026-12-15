@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/nk281/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0069-sqrtx](https://github.com/nk281/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0204-count-primes](https://github.com/nk281/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0507-perfect-number](https://github.com/nk281/LeetCode/tree/main/0507-perfect-number/) | Easy |
@@ -141,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/nk281/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/nk281/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nk281/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 ## Stack
@@ -153,4 +155,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/nk281/LeetCode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nk281/LeetCode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0013-roman-to-integer](https://github.com/nk281/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 <!---LeetCode Topics End-->
